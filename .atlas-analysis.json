@@ -1,0 +1,142 @@
+{
+  "projectType": "framework",
+  "projectName": "Skript",
+  "projectDescription": "A scripting framework for Minecraft Paper that enables server customization through plain English scripts",
+  "theme": "aspen",
+  "primaryColor": "#88AA00",
+  "lightColor": "#A0CC00",
+  "darkColor": "#6B8800",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Get Started",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": ["introduction", "installation"]
+          },
+          {
+            "group": "First Steps",
+            "pages": ["quickstart", "your-first-script"]
+          }
+        ]
+      },
+      {
+        "tab": "Scripting Guide",
+        "groups": [
+          {
+            "group": "Core Concepts",
+            "pages": ["scripting/concepts/script-structure", "scripting/concepts/events-overview", "scripting/concepts/variables", "scripting/concepts/functions"]
+          },
+          {
+            "group": "Language Basics",
+            "pages": ["scripting/basics/comments", "scripting/basics/conditions", "scripting/basics/effects", "scripting/basics/expressions", "scripting/basics/loops"]
+          },
+          {
+            "group": "Advanced Scripting",
+            "pages": ["scripting/advanced/sections", "scripting/advanced/options", "scripting/advanced/command-creation", "scripting/advanced/timers-delays"]
+          }
+        ]
+      },
+      {
+        "tab": "Syntax Reference",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": ["syntax/overview"]
+          },
+          {
+            "group": "Events",
+            "pages": ["syntax/events/player-events", "syntax/events/block-events", "syntax/events/entity-events", "syntax/events/inventory-events", "syntax/events/server-events", "syntax/events/world-events"]
+          },
+          {
+            "group": "Conditions",
+            "pages": ["syntax/conditions/comparison", "syntax/conditions/player-conditions", "syntax/conditions/entity-conditions", "syntax/conditions/block-conditions", "syntax/conditions/item-conditions"]
+          },
+          {
+            "group": "Effects",
+            "pages": ["syntax/effects/player-effects", "syntax/effects/entity-effects", "syntax/effects/block-effects", "syntax/effects/inventory-effects", "syntax/effects/server-effects"]
+          },
+          {
+            "group": "Expressions",
+            "pages": ["syntax/expressions/player-expressions", "syntax/expressions/entity-expressions", "syntax/expressions/block-expressions", "syntax/expressions/item-expressions", "syntax/expressions/world-expressions", "syntax/expressions/utility-expressions"]
+          },
+          {
+            "group": "Types",
+            "pages": ["syntax/types/overview", "syntax/types/primitives", "syntax/types/minecraft-types"]
+          }
+        ]
+      },
+      {
+        "tab": "Advanced",
+        "groups": [
+          {
+            "group": "Addon Development",
+            "pages": ["advanced/addons/getting-started", "advanced/addons/custom-syntax", "advanced/addons/registration"]
+          },
+          {
+            "group": "Java API",
+            "pages": ["advanced/api/overview", "advanced/api/expressions", "advanced/api/effects", "advanced/api/conditions", "advanced/api/events"]
+          },
+          {
+            "group": "Hooks & Integrations",
+            "pages": ["advanced/hooks/worldguard", "advanced/hooks/vault", "advanced/hooks/custom-hooks"]
+          }
+        ]
+      },
+      {
+        "tab": "Resources",
+        "groups": [
+          {
+            "group": "Examples",
+            "pages": ["resources/examples/common-scripts", "resources/examples/minigames", "resources/examples/custom-mechanics"]
+          },
+          {
+            "group": "Help & Support",
+            "pages": ["resources/troubleshooting", "resources/faq", "resources/community"]
+          },
+          {
+            "group": "Contributing",
+            "pages": ["resources/contributing/guidelines", "resources/contributing/code-conventions", "resources/contributing/release-model"]
+          },
+          {
+            "group": "Project Info",
+            "pages": ["resources/changelog", "resources/migration-guides", "resources/licensing"]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Plain English scripting language for Minecraft customization",
+    "391 built-in expressions for game interactions",
+    "123 effects for modifying server behavior",
+    "135 conditions for script logic",
+    "53 event triggers covering player, entity, block, and server events",
+    "Custom command creation system",
+    "Variable storage and persistence",
+    "Function definitions for code reuse",
+    "Addon system for extensibility",
+    "Hook support for WorldGuard, Vault, and other plugins",
+    "Multi-language support (14 languages)",
+    "Built-in documentation generation",
+    "Testing framework for script validation"
+  ],
+  "publicApiSurface": [
+    "ch.njol.skript.Skript - Main plugin class",
+    "ch.njol.skript.lang.Effect - Base effect class",
+    "ch.njol.skript.lang.Expression - Base expression class",
+    "ch.njol.skript.lang.Condition - Base condition class",
+    "ch.njol.skript.events.* - Event classes",
+    "ch.njol.skript.classes.ClassInfo - Type registration",
+    "ch.njol.skript.registrations.Classes - Class registry",
+    "ch.njol.skript.lang.function.Function - Function system",
+    "ch.njol.skript.command.Commands - Command registration",
+    "ch.njol.skript.variables.Variables - Variable system",
+    "ch.njol.skript.hooks.Hook - Plugin hook system",
+    "ch.njol.skript.aliases.Aliases - Item alias system",
+    "ch.njol.skript.doc annotations - Documentation system",
+    "/skript command - Main admin command",
+    "/sk alias - Command alias"
+  ]
+}
